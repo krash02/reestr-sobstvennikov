@@ -8,5 +8,6 @@ build/
 dist/
 output/
 cases/
+_ocr_cache/
 
 *.spec.bak
